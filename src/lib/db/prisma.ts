@@ -66,7 +66,12 @@ function getOrCreatePrismaClient(): PrismaClient {
     if (!connectionString) {
       throw new Error("DATABASE_URL must be set when DB_DRIVER=pg");
     }
-    const pool = globalForPrisma.pgPool ?? new Pool({ connectionString });
+    const pool =
+      globalForPrisma.pgPool ??
+      new Pool({
+        connectionString,
+        max: process.env.VERCEL ? 5 : 10,
+      });
     globalForPrisma.pgPool = pool;
     const adapter = new PrismaPg(pool);
     const client = new PrismaClient({ adapter });

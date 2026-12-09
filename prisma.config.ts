@@ -11,6 +11,7 @@ export default defineConfig({
   datasource: {
     url:
       process.env.DIRECT_URL ??
+      process.env.DATABASE_URL_UNPOOLED ??
       process.env.DATABASE_URL ??
       "postgresql://postgres:postgres@localhost:5432/plant_marketplace",
   },
