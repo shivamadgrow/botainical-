@@ -28,7 +28,7 @@ export default async function HomePage() {
     getPublishedPlantCareArticles(),
   ]);
 
-  // Showcase the exact 4 Cozy Greenery collection plants first if present
+  // Showcase the exact 4 Botanic Home collection plants first if present
   const preferredOrder = [
     "rubber-plant-burgundy-ficus",
     "monstera-deliciosa-indoor-plant",
@@ -50,21 +50,23 @@ export default async function HomePage() {
 
   return (
     <div className="flex flex-col bg-gradient-to-b from-white via-[#F1F7EC] to-[#F1F7EC] overflow-x-hidden">
-      {/* Desktop Hero (Exact Cozy Greenery Figma Layout) */}
+      {/* Desktop Hero (Exact Botanic Home Figma Layout) */}
       <section className="relative mx-auto hidden w-full max-w-[1200px] items-center justify-between px-10 lg:flex lg:h-[610px]">
         {/* Green Stats Band (.band) */}
-        <div className="font-serif absolute bottom-5 left-[20%] right-[calc(50%-50vw)] z-[1] flex h-[125px] items-center gap-[6vw] bg-[#A9BC9B] pl-[6vw] text-center text-[15px] font-medium text-[#17210F]">
-          <div>
-            <b className="block text-[38px] font-normal tracking-[1px]">150+</b>
-            Orders Everyday
-          </div>
-          <div>
-            <b className="block text-[38px] font-normal tracking-[1px]">2450+</b>
-            Products Sold
-          </div>
-          <div>
-            <b className="block text-[38px] font-normal tracking-[1px]">180+</b>
-            Plant Collection
+        <div className="font-serif absolute bottom-5 left-[20%] right-[calc(50%-50vw)] z-[1] flex h-[125px] items-center bg-[#A9BC9B] text-center text-[15px] font-medium text-[#17210F]">
+          <div className="flex w-[clamp(440px,calc(80vw-375px),585px)] items-center justify-between pl-[clamp(18px,2.5vw,44px)] pr-[clamp(16px,2vw,28px)]">
+            <div className="shrink-0">
+              <b className="block text-[38px] font-normal tracking-[1px]">150+</b>
+              Orders Everyday
+            </div>
+            <div className="shrink-0">
+              <b className="block text-[38px] font-normal tracking-[1px]">2450+</b>
+              Products Sold
+            </div>
+            <div className="shrink-0">
+              <b className="block text-[38px] font-normal tracking-[1px]">180+</b>
+              Plant Collection
+            </div>
           </div>
         </div>
 
@@ -91,7 +93,7 @@ export default async function HomePage() {
             </em>
           </h1>
           <p className="my-[22px] mb-[28px] max-w-[440px] text-[15px] leading-[1.7] text-[#2E3B25]">
-            Cozy Greenery curates a collection of beautiful and easy-to-care-for
+            Botanic Home curates a collection of beautiful and easy-to-care-for
             indoor plants, designed to add nature&apos;s serenity to your living
             space across Delhi NCR. We offer unique plant varieties and stylish
             pots from our flagship and verified partner nurseries.
@@ -189,7 +191,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Mobile Curated Hero (Exact Cozy Greenery Mobile View) */}
+      {/* Mobile Curated Hero (Exact Botanic Home Mobile View) */}
       <section className="mx-auto w-full max-w-md px-5 pt-4 pb-8 lg:hidden">
         <div className="rounded-[36px] bg-gradient-to-br from-[#E9EEE3] to-[#DCE5D2] p-5 shadow-md">
           <h1 className="font-serif text-[36px] font-medium leading-[1.15] tracking-[-0.5px] text-[#17210F]">
@@ -282,7 +284,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Our Collection (Exact 4-Card Grid from Cozy Greenery) */}
+      {/* Our Collection (Exact 4-Card Grid from Botanic Home) */}
       <section
         id="coll"
         className="mx-auto w-full max-w-[1200px] px-4 py-10 sm:px-8 lg:px-10 lg:pb-16"

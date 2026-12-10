@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Register Your Nursery",
   description:
-    "Apply to become a verified partner nursery on Vanaura Delhi NCR.",
+    "Apply to become a verified partner nursery on Botanic Home Delhi NCR.",
   alternates: { canonical: "/partner-with-us/register" },
 };
 

@@ -77,7 +77,7 @@ export async function seedDatabase(db: PrismaClient) {
       roleId: roleMap.get("SUPER_ADMIN")!,
       profile: {
         create: {
-          fullName: "Vanaura Super Admin [DEMO]",
+          fullName: "Botanic Home Super Admin [DEMO]",
           phone: "+919810000001",
           preferredPincode: "110074",
         },

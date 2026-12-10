@@ -13,7 +13,7 @@ export default function ShippingPolicyPage() {
         Shipping &amp; Delivery Policy
       </h1>
       <p className="text-[#777F75]">
-        Vanaura currently delivers exclusively to verified, active pincodes
+        Botanic Home currently delivers exclusively to verified, active pincodes
         within Delhi NCR (New Delhi, Gurugram, Noida, Ghaziabad, and
         Faridabad zones configured by our operations team).
       </p>

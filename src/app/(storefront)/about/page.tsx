@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "How Vanaura combines our Chhatarpur flagship nursery with vetted local Delhi NCR partner nurseries.",
+    "How Botanic Home combines our Chhatarpur flagship nursery with vetted local Delhi NCR partner nurseries.",
   alternates: { canonical: "/about" },
 };
 
@@ -16,7 +16,7 @@ export default function AboutPage() {
         Rooted in Delhi NCR Horticulture
       </h1>
       <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#202820]/85">
-        Vanaura began with a single practical problem: live plants ordered
+        Botanic Home began with a single practical problem: live plants ordered
         online across long-haul couriers often arrive heat-stressed or damaged.
         We built a dual-source botanical marketplace that pairs our own
         Chhatarpur flagship nursery with approved neighbourhood partner nurseries
@@ -26,7 +26,7 @@ export default function AboutPage() {
       <div className="relative mt-8 aspect-[16/8] w-full overflow-hidden rounded-xl border border-[#E5E9E1]">
         <Image
           src="/images/nursery-network.jpg"
-          alt="Vanaura greenhouse nursery in Delhi NCR"
+          alt="Botanic Home greenhouse nursery in Delhi NCR"
           fill
           sizes="(max-width: 1024px) 100vw, 1024px"
           className="object-cover"

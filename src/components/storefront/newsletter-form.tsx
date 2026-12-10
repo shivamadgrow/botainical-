@@ -26,7 +26,7 @@ export function NewsletterForm() {
         return;
       }
       setStatus("done");
-      setMessage(data.message ?? "Subscribed to Vanaura seasonal care notes.");
+      setMessage(data.message ?? "Subscribed to Botanic Home seasonal care notes.");
       setEmail("");
     } catch {
       setStatus("error");

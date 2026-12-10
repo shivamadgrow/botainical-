@@ -54,7 +54,7 @@ export function AdminShell({
             <Link href="/admin" className="flex items-center gap-2">
               <Leaf className="h-5 w-5 text-[#8BAF78]" />
               <span className="font-serif text-lg font-bold">
-                Vanaura Operations Admin
+                Botanic Home Operations Admin
               </span>
             </Link>
             <span className="hidden rounded bg-white/15 px-2 py-0.5 text-[11px] font-medium sm:inline">

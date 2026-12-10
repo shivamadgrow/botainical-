@@ -237,7 +237,7 @@ export function CheckoutClient({
         key: data.razorpay.keyId,
         amount: data.razorpay.amountPaise,
         currency: "INR",
-        name: "Vanaura Delhi NCR",
+        name: "Botanic Home Delhi NCR",
         description: `Order ${data.orderNumber}`,
         order_id: data.razorpay.providerOrderId,
         handler: async (resp: {

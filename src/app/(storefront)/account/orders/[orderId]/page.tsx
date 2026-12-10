@@ -92,7 +92,7 @@ export default async function AccountOrderDetailPage({
                 <div>
                   <CardTitle className="text-base">
                     {f.sourceType === "OWN"
-                      ? "Vanaura Flagship Nursery (Chhatarpur)"
+                      ? "Botanic Home Flagship Nursery (Chhatarpur)"
                       : `${f.partner?.businessName ?? "Partner Nursery"}`}
                   </CardTitle>
                   <p className="text-xs text-[#777F75]">

@@ -99,7 +99,7 @@ export function ProductDetailClient({
     }
     setCartNotice(
       res.ok
-        ? { type: "success", text: "Added to your Cozy Greenery cart." }
+        ? { type: "success", text: "Added to your Botanic Home cart." }
         : { type: "error", text: res.error ?? "Unable to add item." }
     );
   }
@@ -154,7 +154,7 @@ export function ProductDetailClient({
         </nav>
 
         <div className="grid gap-10 lg:grid-cols-12">
-          {/* Left Visual Canvas with Cozy Greenery Glassmorphic Care Rings */}
+          {/* Left Visual Canvas with Botanic Home Glassmorphic Care Rings */}
           <div className="lg:col-span-6">
             <div className="relative h-[460px] w-full overflow-hidden rounded-[36px] bg-gradient-to-b from-[#DCE6D2] to-[#E8EEE1] sm:h-[540px]">
               <div className="absolute left-[7%] right-[7%] top-[44px] bottom-[24px]">

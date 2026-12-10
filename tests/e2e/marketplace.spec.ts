@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test.describe("Vanaura Delhi NCR Marketplace E2E", () => {
+test.describe("Botanic Home Delhi NCR Marketplace E2E", () => {
   test("homepage, catalog filtering, search, and pincode serviceability", async ({
     page,
   }) => {
@@ -42,10 +42,10 @@ test.describe("Vanaura Delhi NCR Marketplace E2E", () => {
 
     await page.goto("/product/monstera-deliciosa-indoor-plant");
     await page.getByRole("button", { name: "Add to cart" }).first().click();
-    await expect(page.getByText(/Added to your Cozy Greenery cart/i)).toBeVisible();
+    await expect(page.getByText(/Added to your Botanic Home cart/i)).toBeVisible();
 
     await page.goto("/checkout");
-    await expect(page.getByText(/Vanaura Flagship Nursery/i)).toBeVisible();
+    await expect(page.getByText(/Botanic Home Flagship Nursery/i)).toBeVisible();
     await page.getByRole("button", { name: /Proceed to Pay/i }).click();
 
     // Sandbox verification modal

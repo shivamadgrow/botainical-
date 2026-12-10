@@ -3,7 +3,7 @@ import { Mail, MapPin, Phone, Clock } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Reach Vanaura Delhi NCR customer support, bulk orders, or nursery partnerships.",
+  description: "Reach Botanic Home Delhi NCR customer support, bulk orders, or nursery partnerships.",
   alternates: { canonical: "/contact" },
 };
 
@@ -11,7 +11,7 @@ export default function ContactPage() {
   return (
     <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
       <h1 className="font-display text-3xl font-semibold text-[#173D2B] sm:text-4xl">
-        Contact Vanaura Delhi NCR
+        Contact Botanic Home Delhi NCR
       </h1>
       <p className="mt-2 text-sm text-[#777F75]">
         Questions about an order, plant care, corporate gifting, or nursery
@@ -27,7 +27,7 @@ export default function ContactPage() {
             <p className="flex items-start gap-2.5">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#356B45]" />
               <span>
-                Vanaura Botanicals, Khasra 412, Chhatarpur Main Nursery Road,
+                Botanic Home Botanicals, Khasra 412, Chhatarpur Main Nursery Road,
                 New Delhi — 110074
               </span>
             </p>

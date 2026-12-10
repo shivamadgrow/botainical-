@@ -75,7 +75,7 @@ export function SiteHeader({
     <>
       <header className="relative z-40 bg-white/95 backdrop-blur-sm">
         <div className="mx-auto flex h-20 max-w-[1200px] items-center justify-between px-4 sm:px-8 lg:h-24 lg:px-10">
-          {/* Left Navigation Links (matches Cozy Greenery .nav .l) */}
+          {/* Left Navigation Links (matches Botanic Home .nav .l) */}
           <nav
             aria-label="Primary Navigation"
             className="hidden items-center gap-8 text-[15px] font-semibold lg:flex lg:w-[340px]"
@@ -117,18 +117,18 @@ export function SiteHeader({
             )}
           </button>
 
-          {/* Center Brand Logo (matches Cozy Greenery .logo) */}
+          {/* Center Brand Logo (matches Botanic Home .logo) */}
           <Link
             href="/"
             className="flex items-center gap-1.5 font-serif text-[22px] font-medium text-[#17210F] sm:text-[28px]"
           >
             <Sprout className="h-7 w-7 text-[#4C8F1F]" strokeWidth={1.9} />
             <span>
-              Cozy <b className="font-medium text-[#4C8F1F]">Greenery</b>
+              Botanic <b className="font-medium text-[#4C8F1F]">Home</b>
             </span>
           </Link>
 
-          {/* Right Controls (matches Cozy Greenery .nav .r) */}
+          {/* Right Controls (matches Botanic Home .nav .r) */}
           <div className="flex items-center justify-end gap-2 lg:w-[340px] lg:gap-2.5">
             <button
               type="button"
@@ -263,7 +263,7 @@ export function SiteHeader({
         ) : null}
       </header>
 
-      {/* Cozy Greenery Mobile Floating Pill Navigation */}
+      {/* Botanic Home Mobile Floating Pill Navigation */}
       <div className="fixed inset-x-4 bottom-3 z-40 flex gap-2 lg:hidden">
         <Link
           href="/plants"
@@ -311,7 +311,7 @@ export function SiteHeader({
       <Modal
         open={searchModalOpen}
         onClose={() => setSearchModalOpen(false)}
-        title="Search Cozy Greenery"
+        title="Search Botanic Home"
         description="Find indoor plants, flowering shrubs, planters, and soil kits."
       >
         <form onSubmit={handleSearchSubmit} className="flex gap-2">

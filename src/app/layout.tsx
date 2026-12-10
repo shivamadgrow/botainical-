@@ -21,16 +21,16 @@ export const metadata: Metadata = {
     process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000"
   ),
   title: {
-    default: "Cozy Greenery | Delhi NCR Plant & Nursery Marketplace",
-    template: "%s | Cozy Greenery",
+    default: "Botanic Home | Delhi NCR Plant & Nursery Marketplace",
+    template: "%s | Botanic Home",
   },
   description:
-    "Cozy Greenery curates beautiful and easy-to-care-for indoor & outdoor plants from our flagship nursery and verified Delhi NCR partner nurseries.",
+    "Botanic Home curates beautiful and easy-to-care-for indoor & outdoor plants from our flagship nursery and verified Delhi NCR partner nurseries.",
   openGraph: {
     type: "website",
     locale: "en_IN",
-    siteName: "Cozy Greenery",
-    title: "Cozy Greenery | Bring Nature's Beauty into your Home",
+    siteName: "Botanic Home",
+    title: "Botanic Home | Bring Nature's Beauty into your Home",
     description:
       "Shop nursery-grown plants, pots, and care essentials delivered across serviceable Delhi NCR pincodes.",
   },

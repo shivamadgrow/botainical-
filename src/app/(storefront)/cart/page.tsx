@@ -73,7 +73,7 @@ export default function CartPage() {
         {cartItems.length === 0 ? (
           <EmptyState
             title="Your cart is empty."
-            description="Explore our Cozy Greenery plant collection and add your favorites."
+            description="Explore our Botanic Home plant collection and add your favorites."
             action={
               <Link
                 href="/plants"

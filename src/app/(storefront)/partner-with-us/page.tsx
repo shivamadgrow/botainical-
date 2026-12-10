@@ -12,9 +12,9 @@ import {
 import { Badge } from "@/components/ui";
 
 export const metadata: Metadata = {
-  title: "Partner Your Nursery With Vanaura Delhi NCR",
+  title: "Partner Your Nursery With Botanic Home Delhi NCR",
   description:
-    "Join Vanaura's verified Delhi NCR partner nursery network. List stock, fulfil nearby pincodes, and receive transparent settlements.",
+    "Join Botanic Home's verified Delhi NCR partner nursery network. List stock, fulfil nearby pincodes, and receive transparent settlements.",
   alternates: { canonical: "/partner-with-us" },
 };
 

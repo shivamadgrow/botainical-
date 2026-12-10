@@ -46,7 +46,7 @@ export function PartnerShell({
             <Link href="/partner/dashboard" className="flex items-center gap-2">
               <Leaf className="h-5 w-5 text-[#8BAF78]" />
               <span className="font-serif text-lg font-bold">
-                Vanaura Partner Hub
+                Botanic Home Partner Hub
               </span>
             </Link>
             <span className="hidden rounded bg-white/10 px-2.5 py-0.5 text-xs text-white/90 sm:inline">

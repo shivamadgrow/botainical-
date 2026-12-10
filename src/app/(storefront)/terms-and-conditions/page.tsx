@@ -13,7 +13,7 @@ export default function TermsPage() {
         Terms &amp; Conditions
       </h1>
       <p className="text-[#777F75]">
-        By accessing Vanaura Delhi NCR, you agree to provide accurate delivery
+        By accessing Botanic Home Delhi NCR, you agree to provide accurate delivery
         pincodes and contact information. Live plants are natural specimens;
         height and leaf count may vary slightly within the stated variant
         range.

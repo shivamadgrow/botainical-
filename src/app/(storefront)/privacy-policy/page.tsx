@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How Vanaura protects customer and partner data.",
+  description: "How Botanic Home protects customer and partner data.",
   alternates: { canonical: "/privacy-policy" },
 };
 

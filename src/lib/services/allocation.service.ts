@@ -174,7 +174,7 @@ export async function planOrderAllocation(
         {
           sourceType: "OWN",
           partnerId: null,
-          sourceLabel: "Vanaura Flagship Nursery (Chhatarpur)",
+          sourceLabel: "Botanic Home Flagship Nursery (Chhatarpur)",
           estimatedDays: pincode.zone.estimatedDays,
           deliveryFeePaise,
           subtotalPaise,
@@ -184,7 +184,7 @@ export async function planOrderAllocation(
       subtotalPaise,
       deliveryFeePaise,
       unavailableItems: [],
-      message: "All items available from Vanaura Flagship Nursery.",
+      message: "All items available from Botanic Home Flagship Nursery.",
     };
   }
 
@@ -218,7 +218,7 @@ export async function planOrderAllocation(
       const existing = groupMap.get(key) ?? {
         sourceType: "OWN" as const,
         partnerId: null,
-        sourceLabel: "Vanaura Flagship Nursery (Chhatarpur)",
+        sourceLabel: "Botanic Home Flagship Nursery (Chhatarpur)",
         estimatedDays: pincode.zone.estimatedDays,
         deliveryFeePaise: toPaise(pincode.zone.baseDeliveryFee),
         subtotalPaise: 0,

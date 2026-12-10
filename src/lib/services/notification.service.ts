@@ -237,8 +237,8 @@ export const notificationService = {
       userId: args.userId,
       email: args.email,
       templateKey: "CUSTOMER_REGISTERED",
-      subject: "Welcome to Vanaura Delhi NCR",
-      body: `Namaste ${args.fullName}, your Vanaura account is ready. Enter your Delhi NCR pincode to check live nursery delivery availability.`,
+      subject: "Welcome to Botanic Home Delhi NCR",
+      body: `Namaste ${args.fullName}, your Botanic Home account is ready. Enter your Delhi NCR pincode to check live nursery delivery availability.`,
       inApp: true,
     });
   },
@@ -340,7 +340,7 @@ export const notificationService = {
       email: args.email,
       phone: args.phone,
       templateKey: "PARTNER_APPLICATION_RECEIVED",
-      subject: "Partner Nursery Application Received — Vanaura Delhi NCR",
+      subject: "Partner Nursery Application Received — Botanic Home Delhi NCR",
       body: `Thank you for applying with ${args.businessName}. Our operations team will review your documents and serviceable pincodes shortly.`,
       inApp: true,
     });
@@ -360,7 +360,7 @@ export const notificationService = {
       phone: args.phone,
       templateKey: args.approved ? "PARTNER_APPROVED" : "PARTNER_REJECTED",
       subject: args.approved
-        ? `${args.businessName} approved on Vanaura`
+        ? `${args.businessName} approved on Botanic Home`
         : `Partner application update for ${args.businessName}`,
       body: args.approved
         ? `Congratulations! ${args.businessName} is now approved. You can sign in to /partner/dashboard to manage inventory and orders.`

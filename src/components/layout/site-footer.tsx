@@ -13,7 +13,7 @@ export function SiteFooter() {
             >
               <Sprout className="h-7 w-7 text-[#7BE05A]" />
               <span>
-                Cozy <b className="font-medium text-[#7BE05A]">Greenery</b>
+                Botanic <b className="font-medium text-[#7BE05A]">Home</b>
               </span>
             </Link>
             <p className="text-sm leading-relaxed text-white/75">
@@ -171,7 +171,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-white/15 pt-6 text-xs text-white/60 sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} Cozy Greenery — Delhi NCR Nursery Marketplace.</p>
+          <p>© {new Date().getFullYear()} Botanic Home — Delhi NCR Nursery Marketplace.</p>
           <p>Delivery limited to active verified Delhi NCR pincodes.</p>
         </div>
       </div>

@@ -57,7 +57,7 @@ function LoginFormInner() {
       <Card className="w-full">
         <CardHeader>
           <CardTitle className="text-2xl text-[#173D2B]">
-            Sign In to Vanaura
+            Sign In to Botanic Home
           </CardTitle>
           <p className="mt-1 text-xs text-[#777F75]">
             Customers, Partner Nurseries, and Operations Admins
@@ -90,7 +90,7 @@ function LoginFormInner() {
           </form>
 
           <p className="text-center text-xs text-[#777F75]">
-            New to Vanaura?{" "}
+            New to Botanic Home?{" "}
             <Link
               href="/register"
               className="font-semibold text-[#173D2B] hover:underline"
